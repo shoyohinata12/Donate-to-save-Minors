@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       body{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: url("https://africanarguments.org/wp-content/uploads/2024/11/child-miners-in-eastern-congo-july-2010.jpg");
+      background-size: cover;
+
+       }
+       header{
+        background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+       }
+       .container
+       {
+        position: relative;
+        width: 360px;
+        border: 5px solid  black;
+        padding: 30px;
+        width: 360px;
+        background-color: #f4f4f4;
+        border-radius: 10px;
+       }
+       .diamond-icons{
+        display: flex !important ;
+        justify-content: space-evenly;
+       }
+       .diamond{
+        width: 60px;
+        height: 60px;
+        transform: rotate(45 deg);
+        animation: float 2s ease-in-out infinite;
+       }
+       .d1{ animation-delay: 0s; }
+       .d2{ animation-delay: 0.3s; }
+       .d3{ animation-delay: 0.6s; }
+       .d4{ animation-delay: 0.9s; }
+       .d5{ animation-delay: 1.2s; }
+       
+       
+   
+       label{
+        display: block;
+        margin-top: 15px;
+        color: green;
+        font-weight: 800;
+       }
+       input,select{
+        padding: 10px;
+        border-radius: 10px;
+       }
+       .btn{
+       background-color:  #27ae60; 
+       width: 100%;
+       padding: 12px;
+       margin-top: 20px;
+       color: white;
+       font-weight: 800;
+       cursor: pointer;
+
+       }
+       .btn:hover{
+    background-color: #219150;
+    transform: scale( 1.03);
+       }
+       .heartitem{
+        font-size: 40px;
+        text-align: center;
+       animation: bounce 1.5s infinite;
+       }
+
+       @keyframes float{
+          0%,100%{
+
+            transform: scale(1);
+        }
+        50%{
+transform: scale(1.5);
+        }
+       }
+
+    
+       
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="diamond-icons">
+            <div class="diamond d1">💎 </div>
+            <div class="diamond d2">💎 </div>
+            <div class="diamond d3">💎 </div>
+            <div class="diamond d4">💎 </div>
+            <div class="diamond d5">💎 </div>
+
+        </div>
+        <header>
+
+            <h1>
+                Help Families Affected by Mining Accidents 🌍
+            </h1>
+        </header>
+        <form action="">
+            <label for="">Your Name</label>
+            <input type="text" name="" id="" placeholder="Enter Your Name">
+            <label for="">Your Age</label>
+            <input type="number" name="" id="" placeholder="Enter Your Age">
+            <label for="">Disired Amount (U.S $)</label>
+            <select name="" id="">
+                <option value="">Select</option>
+                <option value="">1 $</option>
+                <option value="">5 $</option>
+                <option value="">10 $</option>
+                <option value="">15 $</option>
+                <option value="">20 $</option>
+                <option value="">25 $</option>
+                <option value="">50 $</option>
+                <option value="">75 $</option>
+                <option value="">100 $</option>
+            </select>
+            <label for="">Date Of Birth</label>
+            <input type="date" name="" id="">
+            <br>
+            <label for="">Monthly Subscription</label>
+            <input type="radio" name="Yes"> Yes
+            <input type="radio" name="No"> No
+            <br>
+            <input class="btn" type="submit" value="Donate Now 💖">
+            <input class="btn" type="reset"value="reset">
+            
+            
+            <h5>Designed And Operated By S-E-AI</h5>
+
+        </form>
+
+
+    </div>
+    
+</body>
+</html>
